@@ -108,6 +108,8 @@
    python project/proofread_gui.py
    ```
 
+   ※Windowsの場合は `NDLOCR-Lite-proofreader.bat` のダブルクリックでも起動できます（詳細は [Windowsでの起動](#windowsでの起動) を参照）。
+
 2. **画像を選択**：メイン画面の「フォルダ選択」または「ファイル選択」から OCR 対象の画像を選びます。
 3. **向きの確認・回転保存**：「画像表示」ウィンドウでページの向きを確認し、必要に応じて「↻ 90°回転」で調整して「回転を保存」を押します。回転が不要な場合はそのまま次へ進んでください。
 4. **OCR実行**：「OCR実行」をクリックすると、バックグラウンドで OCR が実行され、完了後に校正画面へ自動で読み込まれます（途中で止めたい場合は「OCR中断」で停止できます）。
@@ -133,9 +135,9 @@ ndlocr-lite-proofreader/
 ├── Doc/
 │   └── images/                    # README用スクリーンショット・検証用画像
 │       ├── image00.png
-│       ├── image01.jpg
-│       ├── image02.jpg
-│       └── OCR_image.jpg
+│       ├── image01.png
+│       ├── image02.png
+│       └── OCR_image.png
 └── project/
     ├── proofread_gui.py           # メインGUIアプリケーション（OCR操作・校正・保存管理）
     ├── run_ocr.py                 # 画像の正立・回転処理および ndlocr-lite 実行モジュール
