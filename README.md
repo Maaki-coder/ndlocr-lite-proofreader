@@ -81,24 +81,31 @@
    git clone https://github.com/MaaKi-coder/ndlocr-lite-proofreader.git
    cd ndlocr-lite-proofreader
    ```
-
+   
 2. 仮想環境を作成して有効化します（推奨）。
 
    * **Windows (PowerShell / コマンドプロンプト)**
 
      ```bash
+     # NDLOCR-Lite-proofreader フォルダに移動してから仮想環境を構築
      python -m venv .venv
+
+     # 仮想環境を有効化
      .venv\Scripts\activate
      ```
+     ※ Windows で Git Bash を使う場合は source .venv/Scripts/activate を実行してください。
 
    * **macOS / Linux**
 
      ```bash
+     # NDLOCR-Lite-proofreader フォルダに移動してから仮想環境を構築
      python3 -m venv .venv
+
+     # 仮想環境を有効化
      source .venv/bin/activate
      ```
 
-3. 必要なパッケージをインストールします。
+3. 必要なパッケージ（ndlocr-lite 含む）をインストールします。
 
    ```bash
    pip install -r requirements.txt
@@ -109,21 +116,39 @@
 ## 使い方
 
 1. 仮想環境を有効化した状態で、GUI アプリを起動します。
+   
+   * **Windows (PowerShell / コマンドプロンプトで仮想環境を有効化して起動)**
+      ```bash
+      # 仮想環境を有効化
+      .venv\Scripts\activate
 
-   ```bash
-   python project/proofread_gui.py
-   ```
+      # 校正支援GUIを起動
+      python project/proofread_gui.py
+      ```
+   
+   * **macOS / Linux（仮想環境を有効化して起動）**
+      ```bash
+      # 仮想環境を有効化
+      source .venv\bin\activate
+     
+      # 校正支援GUIを起動
+      python project/proofread_gui.py
+      ```
 
-   ※Windowsの場合は `NDLOCR-Lite-proofreader.bat` のダブルクリックでも起動できます（詳細は [Windowsでの起動](#windowsでの起動) を参照）。
+     ※Windowsの場合は ダウンロードしたフォルダ内にある `NDLOCR-Lite-proofreader.bat` のダブルクリックでも起動できます（詳細は [Windowsでの起動](#windowsでの起動) を参照）。
 
 2. **画像を選択**：メイン画面の「フォルダ選択」または「ファイル選択」から OCR 対象の画像を選びます。
+
 3. **向きの確認・回転保存**：「画像表示」ウィンドウでページの向きを確認し、必要に応じて「↻ 90°回転」で調整して「回転を保存」を押します。回転が不要な場合はそのまま次へ進んでください。
+
 4. **OCR実行**：「OCR実行」をクリックすると、バックグラウンドで OCR が実行され、完了後に校正画面へ自動で読み込まれます（途中で止めたい場合は「OCR中断」で停止できます）。
+
 5. **校正作業**：
    * テキスト入力欄に表示されたテキストと、画像ビューア上でハイライトされた該当行を突き合わせながら誤認識を修正し、「次の行と連結する」のオン／オフを確認します。
    * 「プレビュー」ボタンを押すと、縦書き／横書きの行空きや段落などの組み上がりや、半角記号・半角スペースの混入を別ウィンドウで確認できます。
    * 「プレビュー」上では編集中の行が青色で強調されるため、修正の進行をリアルタイムで確認できます。
    * 「次へ →」「← 前」「修正を保存」で進みながら保存でき、指定した保存先（デフォルト：`OCR完成版_テキスト.txt`）へ連結済みテキストが出力されます。
+
 6. **保存・作業データ削除**：
    * 校正作業を中断・終了する場合は、「保存」をクリックして校正結果と進捗を保存してからウィンドウを閉じます（「再開」ボタンで途中から再開できます）。
    * すべての校正作業が完了したら、「保存」をクリックしてテキストを確定させたあと、「作業データ削除」をクリックすると中間ファイルや作業用フォルダを削除できます。
@@ -159,6 +184,12 @@ ndlocr-lite-proofreader/
 ## Windowsでの起動
 
 Windowsを使用する場合は、ダウンロードしたフォルダ内にある `NDLOCR-Lite-proofreader.bat` をダブルクリックすると、アプリケーションが起動します。起動が確認できたら、デスクトップにショートカット（アイコンは、お好きなものに変更）を作成して使えます。
+
+* **Windows（ランチャーから起動）**
+  ```bat
+  # プロジェクトルートにあるバッチファイルを実行（ダブルクリック）
+  NDLOCR-Lite-proofreader.bat
+  ```
 
 ---
 
