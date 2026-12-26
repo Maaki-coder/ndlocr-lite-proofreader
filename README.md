@@ -113,7 +113,7 @@
    pip install -r requirements.txt
    ```
 
-### Git未導入・Windows向け入手方法
+#### Git未導入・Windows向け入手方法
 リポジトリ（このページ）上部の **Code → Download ZIP** から一式を取得できます。
 
 > **注意**：`ndlocr-lite` の実行要件や詳細については、[NDLOCR-Lite 公式リポジトリ](https://github.com/ndl-lab/ndlocr-lite) もあわせてご参照ください。
