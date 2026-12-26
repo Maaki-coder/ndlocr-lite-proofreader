@@ -8,7 +8,7 @@
 
 ## 主な機能
 
-※入手方法（Git未導入・Windows向け）については、[セットアップ](#セットアップインストール方法)をご覧ください。
+※入手方法（Git未導入・Windows向け）については、[セットアップ](#setup)をご覧ください。
 
 * **画像フォルダ／複数ファイルの読み込み＆OCR実行**
   * フォルダ一括指定または複数画像ファイルの個別選択（`.jpg`, `.jpeg`, `.png`, `.tif`, `.tiff` など）に対応
@@ -68,6 +68,7 @@
   * `TkEasyGUI>=1.0.40,<2.0.0`
   * `ndlocr-lite>=2.0.0,<3.0.0`
 
+<a id="setup"></a>
 ## セットアップ（インストール方法）
 
 > **Python がまだ入っていない場合**
@@ -140,7 +141,7 @@
       python project/proofread_gui.py
       ```
 
-     ※Windowsの場合は ダウンロードしたフォルダ内にある `NDLOCR-Lite-proofreader.bat` のダブルクリックでも起動できます（詳細は [Windowsでの起動](#windowsでの起動) を参照）。
+     ※Windowsの場合は ダウンロードしたフォルダ内にある `NDLOCR-Lite-proofreader.bat` のダブルクリックでも起動できます（詳細は [Windowsでの起動](#windows-startup) を参照）。
 
 2. **画像を選択**：メイン画面の「フォルダ選択」または「ファイル選択」から OCR 対象の画像を選びます。
 
@@ -186,6 +187,7 @@ ndlocr-lite-proofreader/
 * **強調表示する半角記号の変更**
   `project/halfwidth_punct_chars.txt` に 1 行ずつ半角記号を追加・削除することで、プレビュー画面で赤色ハイライトされる対象を調整できます（`##` で始まる行はコメントとして扱われます）。
 
+<a id="windows-startup"></a>
 ## Windowsでの起動
 
 Windowsを使用する場合は、ダウンロードしたフォルダ内にある `NDLOCR-Lite-proofreader.bat` をダブルクリックすると、アプリケーションが起動します。起動が確認できたら、デスクトップにショートカット（アイコンは、お好きなものに変更）を作成して使えます。
